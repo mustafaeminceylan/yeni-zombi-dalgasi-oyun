@@ -4,9 +4,9 @@ Birinci şahıs zombi oyununun Windows sürümü. Unity kurmaya gerek yok.
 
 ## Nasıl oynanır?
 
-1. [Releases](https://github.com/mustafaeminceylan/yeni-zombi-dalgasi-oyun/releases/latest) sayfasından `YeniZombiDalgasi.zip` dosyasını indir.
+1. **[Oyunu indir](https://github.com/mustafaeminceylan/yeni-zombi-dalgasi-oyun/archive/refs/heads/main.zip)** (yaklaşık 170 MB).
 2. Zip'e sağ tıkla, **Tümünü ayıkla** de.
-3. Çıkan klasördeki `YeniZombiDalgasi.exe` dosyasını aç.
+3. Çıkan klasörde `YeniZombiDalgasi` klasörüne gir, `YeniZombiDalgasi.exe` dosyasını aç.
 
 Windows "bilinmeyen yayıncı" uyarısı gösterirse bunun sebebi oyunun dijital olarak imzalanmamış olmasıdır.
 
